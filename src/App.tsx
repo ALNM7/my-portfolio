@@ -27,8 +27,8 @@ export default function App() {
 
       <main>
         <Hero />
-        <Work onOpen={open} />
         <Experience />
+        <Work onOpen={open} />
         <Stack />
         <About />
         <Contact />

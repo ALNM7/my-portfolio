@@ -8,7 +8,7 @@ export function Experience() {
   return (
     <Section
       id="experience"
-      index="02"
+      index="01"
       title="Experience"
       lede="Two research groups, a semester of benchmark campaigns on production HPC hardware, and an internship in industry."
     >

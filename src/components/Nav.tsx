@@ -6,8 +6,8 @@ import { useTheme } from '../hooks/useTheme';
 import { cn } from '../lib/cn';
 
 const links = [
-  { id: 'work', label: 'Work' },
   { id: 'experience', label: 'Experience' },
+  { id: 'work', label: 'Work' },
   { id: 'stack', label: 'Stack' },
   { id: 'about', label: 'About' },
   { id: 'contact', label: 'Contact' },

@@ -7,7 +7,7 @@ export function Work({ onOpen }: { onOpen: (id: string) => void }) {
   return (
     <Section
       id="work"
-      index="01"
+      index="02"
       title="Selected work"
       lede="Five projects. Each links to its case study and to the repository that publishes the figures."
     >
