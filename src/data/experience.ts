@@ -16,19 +16,15 @@ export const roles: Role[] = [
     period: 'Aug 2026 - Present',
     current: true,
     points: [
-      'Developed a script with a two-flow architecture (ETL) that identifies CBD files by content, ' +
-        'recognizing multiple template versions in English, Spanish and German, converts legacy .xls ' +
-        'files to .xlsx and uploads them to AWS S3.',
-      'Applied execution-time optimization strategies so the job handles large volumes of files in the ' +
-        'background without interrupting the user.',
-      'Implemented incremental state control with file fingerprints (modified date and size).',
-      'Built the S3 upload stage using AWS CLI, working through the Zscaler corporate proxy, with ' +
-        'rotating logs and failure-only alerts.',
-      'Migrated authentication from a provisional technical user to IAM Roles Anywhere with a VW CA ' +
-        'certificate and validated the upload in QAS and production. Coordinated with the S3 consumers ' +
-        'and the AWS account administrator on naming, prefixes and permissions.',
+      'Built an ETL pipeline that identifies business documents by content across English, Spanish and ' +
+        'German templates, converts legacy formats and loads them to AWS S3.',
+      'Added incremental processing, rotating logs and failure-only alerts so large volumes run in the ' +
+        'background without interrupting users.',
+      'Replaced temporary credentials with certificate-based AWS authentication and validated the upload ' +
+        'in test and production.',
+      'Coordinated with cloud and data teams on the production rollout.',
     ],
-    tags: ['PowerShell', 'VBScript', 'ETL', 'AWS S3', 'Power Automate', 'SharePoint'],
+    tags: ['PowerShell', 'ETL', 'AWS S3', 'Automation'],
   },
   {
     title: 'Research Assistant',
@@ -37,7 +33,7 @@ export const roles: Role[] = [
     period: 'Jan - Aug 2026',
     points: [
       'Participated in MentalRiskES 2026, the IberLEF shared task on early detection of mental-health ' +
-        'risk from Spanish social-media text, as part of the BUAP research team.',
+        'risk in Spanish therapy session transcripts, as part of the BUAP research team.',
       'Won 1st place in the Task 1 early-detection category and placed 6th in the general category, with ' +
         'the best R10 score (MAE 0.889) and the lowest energy consumption among all participating teams.',
       'Built and operated the competition pipeline in Python, orchestrating GPT-4o-mini, GPT-4.1-nano and ' +
